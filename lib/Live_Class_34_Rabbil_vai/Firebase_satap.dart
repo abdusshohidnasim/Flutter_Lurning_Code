@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../firebase_options.dart';
 import 'Firebase_To_DataFace.dart';
+import 'flutter to Firebasedata add.dart';
 
 
 void main()async{
@@ -18,6 +19,6 @@ class Myapp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home:  Firebasedataface());
+    return MaterialApp(home:  Fluttertofirebasedataadd());
   }
 }
